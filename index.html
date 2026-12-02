@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zélia Martins Dionísio · Investir no Dubai</title>
+<meta name="description" content="Consultora imobiliária portuguesa no Dubai. Ajudo investidores portugueses a escolher, comprar e rentabilizar casa no Dubai, em português.">
+<meta property="og:title" content="O Dubai, em português · Zélia Martins Dionísio">
+<meta property="og:description" content="Consultoria imobiliária no Dubai para investidores portugueses.">
+<meta property="og:image" content="img/hero.webp">
+<meta name="theme-color" content="#121530">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121530'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23C9A86A'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, trusted, Portuguese — a friend in Dubai who explains without rushing.
+   IDEA: a bridge between Portugal and Dubai; the site behaves like a private advisory brochure.
+   PICTURE: Dubai skyline at dusk with Zélia in front; the lead form sits in the first screen.
+   COLOUR and TYPE: brand navy #121530, gold gradient accents, ivory bands; Montserrat throughout.
+   LAYOUT: hero + form, why Dubai, featured project with payment simulator, method, about, FAQ, contact. */
+:root{--navy:#121530;--navy2:#1C2148;--navy3:#232A5C;--gold:#C9A86A;--gold2:#E3C88F;--ivory:#F5F2EC;--muted:#A9ADC6;--ink:#121530;
+--grad:linear-gradient(180deg,#FAE4B2 0%,#DEB870 55%,#A87C3A 100%);--goldbtn:linear-gradient(180deg,#E9CE92,#C9A86A 60%,#B08A4E)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--navy);color:#fff;font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px);font-weight:700;letter-spacing:-.01em}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,8vw,112px) 0}
+.ivory{background:var(--ivory);color:var(--ink)}
+.gold{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{font-size:14px;font-weight:600;color:var(--gold);margin-bottom:14px}
+.ivory .kicker{color:#9A7A3E}
+.lead{font-size:18px;color:rgba(255,255,255,.82);max-width:620px;margin-top:18px}
+.ivory .lead{color:#3c4063}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:40px;border:0;font:600 16px Montserrat,sans-serif;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn-gold{background:var(--goldbtn);color:var(--navy);box-shadow:0 10px 24px rgba(201,168,106,.28)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(201,168,106,.38)}
+.btn-line{background:transparent;color:#fff;border:1.5px solid rgba(201,168,106,.7)}
+.btn-line:hover{background:rgba(201,168,106,.12)}
+.ivory .btn-line{color:var(--navy)}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(18,21,48,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(201,168,106,.25)}
+.nav{display:flex;align-items:center;gap:28px;height:76px}
+.brand{text-decoration:none;line-height:1.15}.brand b{display:block;font-size:17px;font-weight:700}.brand span{font-size:12px;color:var(--gold2)}
+.nav nav{display:flex;gap:26px;margin-left:auto}
+.nav nav a{text-decoration:none;font-size:15px;font-weight:500;color:rgba(255,255,255,.85)}.nav nav a:hover{color:var(--gold2)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:110px 0 60px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(img/hero.webp) center 60%/cover}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,21,48,.96) 0%,rgba(18,21,48,.86) 38%,rgba(18,21,48,.35) 70%,rgba(18,21,48,.15)),linear-gradient(0deg,var(--navy) 0%,transparent 30%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:end;width:100%}
+.hero h1{font-size:clamp(42px,6.2vw,76px);font-weight:800;letter-spacing:-.02em}
+.hero .who{position:relative;align-self:end;justify-self:center;width:min(420px,100%)}
+.hero .who img{width:100%;filter:drop-shadow(0 30px 50px rgba(0,0,0,.5))}
+.hero .who::before{content:"";position:absolute;inset:18% 6% 0;background:radial-gradient(circle at 50% 45%,rgba(201,168,106,.35),transparent 65%);filter:blur(10px)}
+.hero .who img{position:relative;-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);mask-image:linear-gradient(180deg,#000 75%,transparent)}
+.tag{position:absolute;left:-10px;bottom:28px;background:rgba(18,21,48,.85);backdrop-filter:blur(10px);border:1px solid rgba(201,168,106,.6);border-radius:16px;padding:12px 16px;font-size:13px;line-height:1.35}
+.tag b{display:block;font-size:15px}
+/* form */
+.card{background:linear-gradient(180deg,rgba(35,42,92,.88),rgba(24,28,62,.92));border:1px solid rgba(201,168,106,.55);border-radius:24px;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.4);backdrop-filter:blur(16px);margin-top:34px;max-width:620px}
+.card h3{font-size:19px}.card .sub{font-size:14px;color:var(--muted);margin-top:6px}
+.steps{display:flex;gap:8px;margin:16px 0 14px}.steps i{height:4px;flex:1;border-radius:4px;background:rgba(255,255,255,.15)}.steps i.on{background:var(--grad)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px}
+label{display:block;font-size:13px;font-weight:600;color:var(--gold2);margin-bottom:6px}
+input,select{width:100%;min-height:50px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(10,12,30,.5);color:#fff;font:16px Montserrat,sans-serif;padding:0 14px}
+input::placeholder{color:rgba(255,255,255,.45)}
+.tel{display:flex;gap:8px}.tel select{width:118px;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{margin:0;color:#fff;font-weight:500;font-size:14px;border:1px solid rgba(255,255,255,.22);border-radius:30px;padding:10px 14px;cursor:pointer;min-height:44px;display:flex;align-items:center}
+.chips input:checked+label{background:var(--goldbtn);color:var(--navy);border-color:transparent;font-weight:600}
+.chips input:focus-visible+label{outline:3px solid var(--gold2)}
+.q{margin-bottom:14px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:rgba(255,255,255,.75);margin:6px 0 14px}
+.consent input{width:22px;min-height:22px;height:22px;flex:none;margin-top:1px;accent-color:#C9A86A}
+.fine{font-size:13px;color:rgba(255,255,255,.55);margin-top:12px}
+.err{color:#ffb4a8;font-size:13px;min-height:18px;margin-top:6px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.back{background:none;border:0;color:var(--muted);font:500 15px Montserrat;cursor:pointer;min-height:44px;padding:0 8px}
+.ok{text-align:center;padding:10px 0}.ok .tick{width:58px;height:58px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:var(--goldbtn);color:var(--navy);font-size:28px;font-weight:800}
+[hidden]{display:none!important}
+/* trust strip */
+.strip{border-top:1px solid rgba(201,168,106,.25);border-bottom:1px solid rgba(201,168,106,.25)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-top:26px;padding-bottom:26px}
+.strip div{display:flex;gap:12px;align-items:center;font-size:15px;color:rgba(255,255,255,.85)}
+.ico{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.4)}
+.ico svg{width:22px;height:22px;stroke:var(--gold2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ivory .ico{background:#fff;border-color:rgba(201,168,106,.6)}.ivory .ico svg{stroke:#9A7A3E}
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
+.grid6{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid6 article{background:#fff;border-radius:20px;padding:22px;box-shadow:0 10px 30px rgba(18,21,48,.07)}
+.grid6 h3{font-size:17px;margin:14px 0 6px}.grid6 p{font-size:15px;color:#4a4e70}
+.note{font-size:13px;color:#6a6e8c;margin-top:18px}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px}
+.photos figure{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:3/4;position:relative}
+.photos img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}.photos figure:hover img{transform:scale(1.05)}
+.photos figure::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(10,12,30,.75))}.photos figcaption{z-index:1;position:absolute;left:14px;bottom:12px;font-size:15px;font-weight:600;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+/* project */
+.proj{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,70px);align-items:center}
+.phone{width:min(330px,100%);margin:0 auto;border-radius:44px;padding:10px;background:linear-gradient(145deg,#2b2f4a,#0b0d1a 40%,#1d2140);box-shadow:0 40px 80px rgba(0,0,0,.5),0 0 0 1.5px rgba(201,168,106,.55),0 0 70px rgba(201,168,106,.18)}
+.phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:36px;background:#000}
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:28px 0}
+.specs div{border:1px solid rgba(201,168,106,.35);border-radius:16px;padding:14px 16px;background:rgba(255,255,255,.03)}
+.specs small{display:block;font-size:13px;color:var(--muted)}.specs b{font-size:19px;white-space:nowrap}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:28px;padding-bottom:6px}
+.gal img{flex:none;width:min(340px,78vw);aspect-ratio:16/10;object-fit:cover;border-radius:16px;scroll-snap-align:start}
+/* simulator */
+.sim{margin-top:clamp(40px,6vw,70px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;background:linear-gradient(180deg,var(--navy2),var(--navy));border:1px solid rgba(201,168,106,.4);border-radius:28px;padding:clamp(22px,4vw,40px)}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.types button{min-height:44px;padding:0 16px;border-radius:30px;border:1px solid rgba(255,255,255,.25);background:none;color:#fff;font:500 14px Montserrat;cursor:pointer}
+.types button.on{background:var(--goldbtn);color:var(--navy);border-color:transparent;font-weight:700}
+input[type=range]{padding:0;min-height:30px;background:none;border:0;accent-color:#C9A86A}
+.price{font-size:clamp(34px,5vw,48px);font-weight:800;white-space:nowrap}
+.bars{display:flex;flex-direction:column;gap:14px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:baseline}
+.bar .t{font-size:15px;color:rgba(255,255,255,.85)}.bar .v{font-weight:700;font-size:18px;text-align:right;white-space:nowrap}
+.bar .track{grid-column:1/-1;height:12px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden}
+.bar .fill{height:100%;background:var(--grad);border-radius:8px;transition:width .5s}
+/* method */
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:40px;counter-reset:s}
+.method li{list-style:none;background:#fff;border-radius:20px;padding:22px 20px;box-shadow:0 10px 30px rgba(18,21,48,.07);position:relative}
+.method li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--gold2);font-weight:700;margin-bottom:14px}
+.method h3{font-size:17px;margin-bottom:6px}.method p{font-size:14.5px;color:#4a4e70}
+.method{padding:0}
+.quote{margin-top:34px;font-size:clamp(20px,2.4vw,26px);font-weight:600;max-width:760px}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,70px);align-items:center}
+.portrait{position:relative;border-radius:28px;background:radial-gradient(circle at 50% 35%,var(--navy3),var(--navy) 70%);border:1px solid rgba(201,168,106,.45);overflow:hidden;aspect-ratio:4/5;display:flex;align-items:flex-end;justify-content:center}
+.portrait img{width:88%;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+/* faq */
+details{border-bottom:1px solid rgba(18,21,48,.15);padding:6px 0}
+summary{cursor:pointer;list-style:none;font-weight:600;font-size:17px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+summary::after{content:"+";font-size:26px;color:#9A7A3E;flex:none}details[open] summary::after{content:"–"}
+details p{color:#4a4e70;padding:0 0 16px;max-width:760px}
+/* cta + footer */
+.cta{position:relative;overflow:hidden;text-align:center}
+.cta .bg{position:absolute;inset:0;background:url(img/dubai-noite.webp) center/cover;opacity:.35}
+.cta .wrap{position:relative}
+.cta .actions{justify-content:center;margin-top:28px}
+footer{border-top:1px solid rgba(201,168,106,.25);padding:40px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between}
+footer a{color:var(--gold2)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.wa svg{width:30px;height:30px;fill:#fff}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
+@media (max-width:980px){.nav nav{display:none}.method{grid-template-columns:repeat(2,minmax(0,1fr))}.why,.proj,.about,.sim{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.hero{padding-top:96px;align-items:flex-start}.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .who{display:none}.hero .bg::after{background:linear-gradient(180deg,rgba(18,21,48,.55),rgba(18,21,48,.92) 45%,var(--navy))}.strip .wrap{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.grid6,.specs{grid-template-columns:minmax(0,1fr)}.photos{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.photos figcaption{font-size:12px}.method{grid-template-columns:minmax(0,1fr)}.brand span{display:none}.nav{gap:12px}.nav .btn{padding:0 16px;font-size:14px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap nav">
+  <a class="brand" href="#inicio"><b>Zélia Martins Dionísio</b><span>Consultora imobiliária no Dubai</span></a>
+  <nav aria-label="Principal"><a href="#dubai">Porquê o Dubai</a><a href="#palm-central">Palm Central</a><a href="#como-trabalho">Como trabalho</a><a href="#sobre">Sobre</a><a href="#perguntas">Perguntas</a></nav>
+  <a class="btn btn-gold" href="#contacto">Falar comigo</a>
+</div></header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="bg" role="img" aria-label="Skyline do Dubai ao pôr do sol"></div>
+  <div class="wrap">
+    <div>
+      <h1>O Dubai,<br><span class="gold">em português.</span></h1>
+      <p class="lead">Sou portuguesa e vivo no Dubai há muitos anos. Ajudo investidores portugueses a escolher, comprar e rentabilizar uma casa no Dubai, e continuo presente depois da compra.</p>
+      <div class="card" id="contacto">
+        <form id="lead" novalidate>
+          <div id="s1">
+            <h3>Receba uma seleção de projetos para o seu perfil</h3>
+            <p class="sub">Diga-me o que procura e envio-lhe as melhores opções, em português.</p>
+            <div class="steps" aria-hidden="true"><i class="on"></i><i></i></div>
+            <div class="row">
+              <div><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" placeholder="O seu nome" required></div>
+              <div><label for="tel">WhatsApp</label>
+                <div class="tel"><select id="indicativo" name="indicativo" aria-label="Indicativo do país">
+                  <option value="+351" selected>🇵🇹 +351</option><option value="+971">🇦🇪 +971</option><option value="+33">🇫🇷 +33</option><option value="+41">🇨🇭 +41</option><option value="+44">🇬🇧 +44</option><option value="+352">🇱🇺 +352</option><option value="+49">🇩🇪 +49</option><option value="+34">🇪🇸 +34</option><option value="+55">🇧🇷 +55</option><option value="+1">🇺🇸 +1</option><option value="+244">🇦🇴 +244</option><option value="+258">🇲🇿 +258</option><option value="">Outro</option>
+                </select><input id="tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="912 345 678" required></div></div>
+            </div>
+            <p class="err" id="e1" role="alert"></p>
+            <div class="actions"><button class="btn btn-gold" type="button" id="next">Continuar →</button><span class="fine" style="margin:0">Passo 1 de 2</span></div>
+          </div>
+          <div id="s2" hidden>
+            <h3>Só mais três perguntas</h3>
+            <div class="steps" aria-hidden="true"><i class="on"></i><i class="on"></i></div>
+            <div class="q"><label>O que procura?</label><div class="chips" id="obj"></div></div>
+            <div class="q"><label>Orçamento</label><div class="chips" id="orc"></div></div>
+            <div class="q"><label>Quando pensa investir?</label><div class="chips" id="prz"></div></div>
+            <div class="q"><label for="email">Email (opcional)</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nome@email.com"></div>
+            <input type="hidden" name="interesse" id="interesse">
+            <input type="text" name="empresa" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+            <div class="consent"><input type="checkbox" id="rgpd" name="consentimento" required><label for="rgpd" style="color:inherit;font-weight:400;font-size:13px;margin:0">Aceito ser contactado(a) pela Zélia Martins Dionísio sobre investimento imobiliário no Dubai, nos termos da <a href="privacidade.html">política de privacidade</a>.</label></div>
+            <p class="err" id="e2" role="alert"></p>
+            <div class="actions"><button class="btn btn-gold" type="submit" id="send">Enviar pedido</button><button class="back" type="button" id="prev">← Voltar</button></div>
+          </div>
+        </form>
+        <div class="ok" id="done" hidden>
+          <div class="tick">✓</div>
+          <h3 id="okt">Obrigada!</h3>
+          <p class="sub" style="margin:8px auto 18px;max-width:420px">Recebi o seu pedido. Vou falar consigo pelo WhatsApp com uma primeira seleção de projetos.</p>
+          <a class="btn btn-line wa-link" href="#contacto">Falar já pelo WhatsApp</a>
+        </div>
+        <p class="fine">Os seus dados servem apenas para este contacto. Sem newsletters, sem partilha com terceiros.</p>
+      </div>
+    </div>
+    <div class="who"><img src="img/zelia.webp" alt="Zélia Martins Dionísio" width="638" height="833"><div class="tag"><b>Zélia Martins Dionísio</b>Portuguesa, no Dubai</div></div>
+  </div>
+</section>
+
+<section class="strip"><div class="wrap">
+  <div><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 10h8M8 13h5"/></svg></span>Tudo em português de Portugal, do primeiro contacto à entrega</div>
+  <div><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span>Projetos em planta com pagamentos faseados</div>
+  <div><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Acompanhamento à distância, a partir de Portugal</div>
+</div></section>
+
+<section class="band ivory" id="dubai"><div class="wrap">
+  <div class="why">
+    <div class="rv">
+      <p class="kicker">Porquê o Dubai</p>
+      <h2>Porque é que tantos portugueses estão a olhar para o Dubai</h2>
+      <p class="lead">Impostos, moeda, segurança e planos de pagamento. Explico cada ponto com calma, e o que muda no seu caso concreto.</p>
+      <p class="note">* Regras fiscais dos Emirados Árabes Unidos. Quem tem residência fiscal em Portugal continua sujeito às regras portuguesas. Esta informação não é aconselhamento fiscal; deve confirmar o seu caso com um contabilista.</p>
+    </div>
+    <div class="grid6 rv" id="benefits"></div>
+  </div>
+  <div class="photos rv">
+    <figure><img src="img/dubai-palm.webp" alt="Ilha artificial em forma de palmeira, vista do ar" loading="lazy"><figcaption>Ilhas à beira-mar</figcaption></figure>
+    <figure><img src="img/dubai-praia.webp" alt="Praia e mar turquesa no Dubai, vistos do ar" loading="lazy"><figcaption>Praias de água turquesa</figcaption></figure>
+    <figure><img src="img/dubai-cidade.webp" alt="Avenida principal do Dubai com arranha-céus" loading="lazy"><figcaption>Uma cidade em crescimento</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band" id="palm-central"><div class="wrap">
+  <div class="proj">
+    <div class="rv"><div class="phone"><video src="img/palm-central.mp4" poster="img/palm-central-poster.jpg" controls playsinline preload="none" aria-label="Vídeo do Palm Central narrado pela Zélia"></video></div></div>
+    <div class="rv">
+      <p class="kicker">Em destaque · Palm Jebel Ali</p>
+      <h2>Palm Central, <span class="gold">Frond D</span></h2>
+      <p class="lead">216 residências em três edifícios, no centro da Palm Jebel Ali, com acesso a praia privada e vista mar. Um projeto da Nakheel.</p>
+      <div class="specs">
+        <div><small>T1 a partir de</small><b>AED 2,5M</b></div>
+        <div><small>Entrega prevista</small><b>Outubro 2030</b></div>
+        <div><small>Tipologias</small><b>T1 a T5</b></div>
+        <div><small>Também</small><b>Townhouses e penthouses</b></div>
+      </div>
+      <div class="actions"><a class="btn btn-gold" href="#contacto" data-interest="Palm Central Frond D">Pedir lista de preços</a><a class="btn btn-line wa-link" href="#contacto" data-msg="Olá Zélia, gostava de receber a lista de preços do Palm Central.">Perguntar no WhatsApp</a></div>
+    </div>
+  </div>
+  <div class="gal rv" aria-label="Galeria do Palm Central">
+    <img src="img/pc-g9.webp" alt="Edifícios do Palm Central em frente à praia" loading="lazy">
+    <img src="img/pc-g20.webp" alt="Terraço com vista para a lagoa ao pôr do sol" loading="lazy">
+    <img src="img/pc-g38.webp" alt="Sala de penthouse com pé-direito duplo" loading="lazy">
+    <img src="img/pc-g19.webp" alt="Piscina ao entardecer" loading="lazy">
+    <img src="img/pc-g10.webp" alt="Vista do resort ao fim do dia" loading="lazy">
+  </div>
+  <div class="sim rv" id="simulador">
+    <div>
+      <p class="kicker">Simulador do plano de pagamento</p>
+      <h3 style="font-size:26px">Quanto paga, e quando</h3>
+      <div class="types" id="types"></div>
+      <label for="valor">Valor do imóvel</label>
+      <div class="price gold" id="price">AED 2.500.000</div>
+      <input type="range" id="valor" min="2500000" max="35200000" step="50000" value="2500000" aria-label="Valor do imóvel em dirhams">
+      <p class="fine">Plano do promotor: 20% / 50% / 30% para T1 e T2, 20% / 40% / 40% a partir de T3. Valores indicativos, sujeitos a disponibilidade. Acrescem 4% de taxa do Dubai Land Department.</p>
+    </div>
+    <div class="bars" id="bars" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band ivory" id="como-trabalho"><div class="wrap">
+  <p class="kicker">Como trabalho</p>
+  <h2>Muito mais do que vender uma casa</h2>
+  <p class="lead">A relação começa muito antes da compra e não acaba na escritura.</p>
+  <ol class="method rv" id="method"></ol>
+  <p class="quote rv">O agente entrega a chave. <span style="color:#9A7A3E">Eu fico.</span></p>
+</div></section>
+
+<section class="band" id="sobre"><div class="wrap about">
+  <div class="portrait rv"><img src="img/zelia.webp" alt="Zélia Martins Dionísio" loading="lazy"></div>
+  <div class="rv">
+    <p class="kicker">Sobre mim</p>
+    <h2>A ponte entre Portugal e o Dubai</h2>
+    <p class="lead">Sou portuguesa e vivo no Dubai há muitos anos. Conheço os dois mercados e falo a mesma língua de quem me procura.</p>
+    <p class="lead">Explico sem pressa: zonas, promotores, pagamentos e o que muda quando se investe fora de Portugal. Ajudo a decidir, acompanho a compra à distância e fico depois dela, para arrendar, gerir ou revender quando fizer sentido.</p>
+    <div class="links"><a class="btn btn-gold" href="#contacto">Marcar uma conversa</a><a class="btn btn-line" href="https://www.instagram.com/zeliamartinsdionisio/">Instagram</a></div>
+  </div>
+</div></section>
+
+<section class="band ivory" id="perguntas"><div class="wrap">
+  <p class="kicker">Perguntas frequentes</p>
+  <h2>O que os investidores portugueses me perguntam</h2>
+  <div style="margin-top:30px" id="faq"></div>
+</div></section>
+
+<section class="band cta"><div class="bg"></div><div class="wrap rv">
+  <h2>Vamos falar sobre o seu <span class="gold">investimento no Dubai?</span></h2>
+  <p class="lead" style="margin-left:auto;margin-right:auto">Uma conversa sem compromisso, em português, para perceber o que procura.</p>
+  <div class="actions"><a class="btn btn-gold" href="#contacto">Receber seleção de projetos</a><a class="btn btn-line wa-link" href="#contacto">Falar pelo WhatsApp</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><b style="color:#fff">Zélia Martins Dionísio</b><br>Consultora imobiliária no Dubai</div>
+  <div>WhatsApp: <a href="https://wa.me/971558889295">+971 55 888 9295</a><br>Email: <a href="mailto:Zelia.Dionisio@ophir.ae">Zelia.Dionisio@ophir.ae</a><br>Instagram: <a href="https://www.instagram.com/zeliamartinsdionisio/">@zeliamartinsdionisio</a></div>
+  <div><a href="privacidade.html">Política de privacidade</a><br>© <span id="yr"></span> Zélia Martins Dionísio</div>
+</div></footer>
+<a class="wa wa-link" href="#contacto" aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg></a>
+
+<script>
+{
+/* ===== CONFIG: preencher antes de publicar ===== */
+const WHATSAPP = '971558889295';           // número da Zélia, só dígitos com indicativo, ex.: '9715XXXXXXXX'
+const FORM_ENDPOINT = '';      // URL que recebe os leads (ex.: Web3Forms / Formspree / Cloudflare Function)
+const FORM_KEY = '';           // chave de acesso, se o serviço a pedir (ex.: Web3Forms access_key)
+/* ============================================== */
+const $ = (s) => document.querySelector(s);
+const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+$('#yr').textContent = new Date().getFullYear();
+
+const ICON = {
+  tax: '<path d="M5 19L19 5"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/>',
+  visa: '<rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 17h8"/>',
+  coin: '<circle cx="12" cy="12" r="8"/><path d="M12 7v10M9.5 9.5c0-1.2 1.1-2 2.5-2s2.5.8 2.5 2-1.1 1.7-2.5 2-2.5.8-2.5 2 1.1 2 2.5 2 2.5-.8 2.5-2"/>',
+  plan: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  shield: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+  plane: '<path d="M2 16l20-8-4 12-6-4-3 4v-5z"/>'
+};
+const BEN = [
+  ['tax', 'Sem imposto sobre o rendimento pessoal*', 'Os Emirados não tributam o rendimento pessoal nem as mais-valias de particulares.'],
+  ['visa', 'Golden Visa de 10 anos', 'Imóveis a partir de AED 2 milhões podem dar acesso a residência de 10 anos, renovável, nas regras em vigor.'],
+  ['coin', 'Moeda estável', 'O dirham está indexado ao dólar americano, o que protege o valor do investimento face a oscilações cambiais.'],
+  ['plan', 'Comprar em planta', 'Muitos projetos novos permitem pagar em prestações durante a obra, sem crédito bancário.'],
+  ['shield', 'Segurança', 'O Dubai é das cidades mais seguras do mundo, com regras claras para compradores estrangeiros.'],
+  ['plane', 'Perto de Portugal', 'Há voos diretos entre Lisboa e o Dubai, e grande parte do processo trata-se à distância.']
+];
+$('#benefits').innerHTML = BEN.map(([i, t, d]) => `<article><span class="ico"><svg viewBox="0 0 24 24">${ICON[i]}</svg></span><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const STEPS = [
+  ['Perceber o objetivo', 'Rendimento, valorização, residência ou menos impostos. Cada investidor tem uma razão diferente.'],
+  ['Encontrar a casa certa', 'Zonas, promotores e imóveis escolhidos para esse objetivo e esse orçamento.'],
+  ['Comprar com segurança', 'Reserva, contratos, pagamentos e visitas, mesmo à distância, a partir de Portugal.'],
+  ['Impostos', 'Explico as diferenças entre Portugal e o Dubai e articulo com especialistas.'],
+  ['Arrendar ou revender', 'Pôr a casa a render ou preparar a saída quando fizer sentido.']
+];
+$('#method').innerHTML = STEPS.map(([t, d]) => `<li><h3>${t}</h3><p>${d}</p></li>`).join('');
+
+const FAQ = [
+  ['Posso comprar sem ir ao Dubai?', 'Sim. Em muitos projetos, a reserva, os contratos e os pagamentos tratam-se à distância. Faço as visitas por videochamada e envio toda a documentação para análise antes de decidir.'],
+  ['Quanto preciso para começar?', 'Nos projetos em planta, a reserva costuma ficar entre 10% e 20% do valor, a que se somam 4% de taxa do Dubai Land Department. O restante paga-se em prestações até à entrega, conforme o plano de cada promotor.'],
+  ['Um estrangeiro pode ser proprietário no Dubai?', 'Sim. Nas zonas freehold, os estrangeiros podem comprar em nome próprio, com a propriedade registada no Dubai Land Department.'],
+  ['E os impostos em Portugal?', 'Depende da sua residência fiscal. Quem é residente fiscal em Portugal pode ter de declarar os rendimentos obtidos no Dubai. Explico o enquadramento e recomendo sempre confirmar com um contabilista.'],
+  ['Como é que a Zélia é paga?', 'Nos projetos novos, a comissão é paga pelo promotor. Falamos de tudo isto de forma transparente na primeira conversa.']
+];
+$('#faq').innerHTML = FAQ.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* chips */
+const chips = (id, name, opts) => { $(id).innerHTML = opts.map((o, i) => `<input type="radio" name="${name}" id="${name}${i}" value="${esc(o)}"><label for="${name}${i}">${o}</label>`).join(''); };
+chips('#obj', 'objetivo', ['Rendimento com arrendamento', 'Valorização', 'Viver no Dubai', 'Golden Visa']);
+chips('#orc', 'orcamento', ['Até AED 1M', 'AED 1M a 2M', 'AED 2M a 5M', 'Mais de AED 5M']);
+chips('#prz', 'prazo', ['Próximos 3 meses', '3 a 12 meses', 'Ainda a explorar']);
+
+/* WhatsApp links */
+const waHref = (msg) => WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg || 'Olá Zélia, gostava de saber mais sobre investir no Dubai.')}` : '#contacto';
+document.querySelectorAll('.wa-link').forEach((a) => { a.href = waHref(a.dataset.msg); if (WHATSAPP) { a.target = '_blank'; a.rel = 'noopener'; } });
+document.querySelectorAll('[data-interest]').forEach((a) => a.addEventListener('click', () => { $('#interesse').value = a.dataset.interest; }));
+
+/* form */
+const form = $('#lead');
+const go = (n) => { $('#s1').hidden = n !== 1; $('#s2').hidden = n !== 2; (n === 1 ? $('#nome') : $('#obj input')).focus({preventScroll: true}); };
+$('#next').addEventListener('click', () => {
+  const nome = $('#nome').value.trim(), tel = $('#tel').value.replace(/[^\d]/g, '');
+  if (nome.length < 2) { $('#e1').textContent = 'Escreva o seu nome, por favor.'; $('#nome').focus(); return; }
+  if (tel.length < 6) { $('#e1').textContent = 'Escreva um número de WhatsApp válido.'; $('#tel').focus(); return; }
+  $('#e1').textContent = ''; go(2);
+});
+$('#prev').addEventListener('click', () => go(1));
+const params = new URLSearchParams(location.search);
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if (!$('#rgpd').checked) { $('#e2').textContent = 'Para o contactar, preciso do seu consentimento.'; return; }
+  if (form.empresa.value) return;
+  const d = Object.fromEntries(new FormData(form));
+  delete d.empresa;
+  d.whatsapp = `${d.indicativo}${d.telefone}`.replace(/\s/g, '');
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach((k) => { if (params.get(k)) d[k] = params.get(k); });
+  d.pagina = location.href; d.data = new Date().toLocaleString('pt-PT');
+  $('#send').disabled = true; $('#send').textContent = 'A enviar…'; $('#e2').textContent = '';
+  try {
+    if (FORM_ENDPOINT) {
+      const body = FORM_KEY ? {access_key: FORM_KEY, subject: `Novo lead: ${d.nome}`, ...d} : d;
+      const r = await fetch(FORM_ENDPOINT, {method: 'POST', headers: {'Content-Type': 'application/json', Accept: 'application/json'}, body: JSON.stringify(body)});
+      if (!r.ok) throw new Error('send');
+    }
+    form.hidden = true; $('#done').hidden = false;
+    $('#okt').textContent = `Obrigada, ${d.nome.split(' ')[0]}!`;
+    if (!FORM_ENDPOINT) {
+      const msg = `Olá Zélia, sou ${d.nome}. Objetivo: ${d.objetivo || '-'}. Orçamento: ${d.orcamento || '-'}. Prazo: ${d.prazo || '-'}.${d.interesse ? ' Interesse: ' + d.interesse + '.' : ''}`;
+      const a = $('#done .wa-link'); a.href = waHref(msg); a.textContent = 'Enviar o pedido pelo WhatsApp';
+      $('#done .sub').textContent = 'Falta só um passo: envie-me a mensagem que já preparei no WhatsApp.';
+    }
+    if (window.fbq) window.fbq('track', 'Lead');
+  } catch (err) {
+    $('#e2').textContent = 'Não foi possível enviar. Tente de novo ou fale comigo pelo WhatsApp.';
+  } finally { $('#send').disabled = false; $('#send').textContent = 'Enviar pedido'; }
+});
+
+/* simulator */
+const TYPES = [['T1', 2500000], ['T2', 4400000], ['T2 + quarto de serviço', 5400000], ['T3', 7800000], ['T4', 13500000], ['T5', 18800000], ['Townhouse', 14300000], ['Penthouse', 35200000]];
+const fmt = (n) => 'AED ' + Math.round(n).toLocaleString('pt-PT');
+let big = false;
+const sim = () => {
+  const v = +$('#valor').value;
+  $('#price').textContent = fmt(v);
+  const plan = big ? [['Na reserva', 20], ['Durante a obra (2027 a 2030)', 40], ['Na entrega (prevista out. 2030)', 40]] : [['Na reserva', 20], ['Durante a obra (2027 a 2030)', 50], ['Na entrega (prevista out. 2030)', 30]];
+  $('#bars').innerHTML = plan.map(([t, p]) => `<div class="bar"><span class="t">${t} · ${p}%</span><span class="v">${fmt(v * p / 100)}</span><div class="track"><div class="fill" style="width:${p * 2}%"></div></div></div>`).join('') +
+    `<div class="bar" style="margin-top:6px;padding-top:14px;border-top:1px solid rgba(201,168,106,.3)"><span class="t">Taxa DLD · 4%</span><span class="v">${fmt(v * 0.04)}</span></div>`;
+};
+$('#types').innerHTML = TYPES.map(([t, p], i) => `<button type="button" data-p="${p}" data-big="${i >= 3}" class="${i === 0 ? 'on' : ''}">${t}</button>`).join('');
+$('#types').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#types button').forEach((x) => x.classList.toggle('on', x === b));
+  big = b.dataset.big === 'true'; $('#valor').value = b.dataset.p; sim();
+});
+$('#valor').addEventListener('input', sim);
+sim();
+
+/* header + reveal */
+const hd = $('#top');
+const onScroll = () => hd.classList.toggle('solid', scrollY > 40);
+addEventListener('scroll', onScroll, {passive: true}); onScroll();
+const io = new IntersectionObserver((es) => es.forEach((x) => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold: 0.12});
+document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+}
+</script>
+</body>
+</html>
