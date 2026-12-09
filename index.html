@@ -267,9 +267,9 @@ footer a{color:var(--gold2)}
       <h3 style="font-size:26px">Quanto paga, e quando</h3>
       <div class="types" id="types"></div>
       <label for="valor">Valor do imóvel</label>
-      <div class="price gold" id="price">AED 400 000</div>
-      <input type="range" id="valor" min="400000" max="10000000" step="10000" value="400000" aria-label="Valor do imóvel em dirhams">
-      <p class="fine">Exemplo com um plano típico de projeto em planta: 20% na reserva, 50% durante a obra e 30% na entrega. Cada promotor tem o seu plano, e os valores são indicativos. Acresce a taxa de 4% do Dubai Land Department.</p>
+      <div class="price gold" id="price">100 000 €</div>
+      <input type="range" id="valor" min="100000" max="2500000" step="5000" value="100000" aria-label="Valor do imóvel em euros">
+      <p class="fine">Exemplo com um plano típico de projeto em planta: 20% na reserva, 50% durante a obra e 30% na entrega. Cada promotor tem o seu plano. Valores indicativos em euros, convertidos de dirhams ao câmbio aproximado. Acresce a taxa de 4% do Dubai Land Department.</p>
     </div>
     <div class="bars" id="bars" aria-live="polite"></div>
   </div>
@@ -335,7 +335,7 @@ const ICON = {
 };
 const BEN = [
   ['tax', 'Sem imposto sobre o rendimento pessoal*', 'Os Emirados não tributam o rendimento pessoal nem as mais-valias de particulares.'],
-  ['visa', 'Golden Visa de 10 anos', 'Imóveis a partir de AED 2 milhões podem dar acesso a residência de 10 anos, renovável, nas regras em vigor.'],
+  ['visa', 'Golden Visa de 10 anos', 'Imóveis a partir de AED 2 milhões (cerca de 500 mil €) podem dar acesso a residência de 10 anos, renovável, nas regras em vigor.'],
   ['coin', 'Moeda estável', 'O dirham está indexado ao dólar americano, o que protege o valor do investimento face a oscilações cambiais.'],
   ['plan', 'Comprar em planta', 'Muitos projetos novos permitem pagar em prestações durante a obra, sem crédito bancário.'],
   ['shield', 'Segurança', 'O Dubai é das cidades mais seguras do mundo, com regras claras para compradores estrangeiros.'],
@@ -364,7 +364,7 @@ $('#faq').innerHTML = FAQ.map(([q, a]) => `<details><summary>${q}</summary><p>${
 /* chips */
 const chips = (id, name, opts) => { $(id).innerHTML = opts.map((o, i) => `<input type="radio" name="${name}" id="${name}${i}" value="${esc(o)}"><label for="${name}${i}">${o}</label>`).join(''); };
 chips('#obj', 'objetivo', ['Rendimento com arrendamento', 'Valorização', 'Viver no Dubai', 'Golden Visa']);
-chips('#orc', 'orcamento', ['Até AED 1M', 'AED 1M a 2M', 'AED 2M a 5M', 'Mais de AED 5M']);
+chips('#orc', 'orcamento', ['Até 250 mil €', '250 a 500 mil €', '500 mil a 1,25 M€', 'Mais de 1,25 M€']);
 chips('#prz', 'prazo', ['Próximos 3 meses', '3 a 12 meses', 'Ainda a explorar']);
 
 /* WhatsApp links */
@@ -413,8 +413,8 @@ form.addEventListener('submit', async (e) => {
 });
 
 /* simulator */
-const TYPES = [['Estúdio', 400000], ['T1', 600000], ['T2', 1000000], ['T3', 1600000], ['T4', 2500000], ['Moradia', 4000000]];
-const fmt = (n) => 'AED ' + Math.round(n).toLocaleString('pt-PT');
+const TYPES = [['Estúdio', 100000], ['T1', 150000], ['T2', 250000], ['T3', 400000], ['T4', 626000], ['Moradia', 1000000]];
+const fmt = (n) => Math.round(n).toLocaleString('pt-PT') + ' €';
 const sim = () => {
   const v = +$('#valor').value;
   $('#price').textContent = fmt(v);
